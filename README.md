@@ -1,4 +1,5 @@
-ICU AGENT — Clinical Simulation Dashboard
+                    ICU AGENT 
+ Clinical Simulation Dashboard
 ICU AGENT is a demo clinical monitoring and simulation dashboard built with Vite, React, and TypeScript. It demonstrates real-time vital sign generation, alerting agents, and a compact UI for clinical and family-facing views.
 
 This repository is intended as a showcase and development starting point for rapid prototyping of healthcare monitoring interactions and UX patterns.
